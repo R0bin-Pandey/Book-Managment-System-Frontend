@@ -1,0 +1,16 @@
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.book-card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 12px;
+  text-align: center;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
